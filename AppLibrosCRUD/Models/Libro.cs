@@ -20,8 +20,8 @@ namespace AppLibrosCRUD.Models
         public int Paginas { get; set; }
 
         [Required(ErrorMessage = "El precio es obligatorio")]
-        public int precio { get; set; }
+        public int Precio { get; set; }
 
-        public DateTime fecha { get; set; }
+        public DateTime Fecha { get; set; }
     }
 }
